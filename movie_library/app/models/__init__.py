@@ -1,0 +1,8 @@
+# Пакет моделей БД
+# Импортирует все модели для их регистрации в SQLAlchemy
+# И удобного использования в других модулях приложения
+from app.models.user import User
+from app.models.movie import Movie
+from app.models.genre import Genre
+from app.models.director import Director
+from app.models.favorite import Favorite
